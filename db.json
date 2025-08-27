@@ -1,0 +1,60 @@
+{
+    "users": [
+        {
+            "id": "7309",
+            "email": "ragib@gmail.com",
+            "password": "$2b$10$M/1QvPg3D1j0c57xBbLvFu/Y5VBMya.QvdFtiUboO3UsrvWdaRYFW",
+            "fname": "ragib",
+            "lname": "intiser",
+            "role": "admin"
+        },
+        {
+            "id": "99c0",
+            "email": "jack@gmail.com",
+            "password": "$2b$10$CSaDkVM.m88BsJ42pe5Ti.r6954yxhHuZWrb63y/Z2ln9TN6xewPu",
+            "fname": "jack",
+            "lname": "daniels",
+            "role": "user"
+        },
+        {
+            "id": "b58b",
+            "email": "king@gmail.com",
+            "password": "$2b$10$rSZrZEm5LkcwZDT7fDkpdOC/i0FLuGTR4Ozm4seOjfdBcQ4U.bQKy",
+            "fname": "king",
+            "lname": "richard",
+            "role": "user"
+        }
+    ],
+    "posts": [
+        {
+            "id": "e50b",
+            "author": "99c0",
+            "authorName": "jack daniels",
+            "postTime": "8/24/2025, 6:26:36 PM",
+            "title": "A calm day on the sea",
+            "content": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vitae culpa mollitia natus sunt iusto non, esse doloribus fugiat optio accusamus aut ducimus vel tenetur assumenda distinctio expedita itaque hic alias.\r\nTotam esse eaque nemo cumque iusto. Corrupti saepe ipsam, sequi praesentium ad, aspernatur magni similique eius non, ab animi earum quae quaerat recusandae neque eaque hic? Sapiente deleniti architecto eligendi omnis, quisquam, minima mollitia quae at optio voluptatibus vel, dolorum earum fugit repellendus quia officia odit aspernatur est perspiciatis ipsam excepturi temporibus expedita modi? Libero est deserunt placeat minus aperiam sunt accusamus aliquam quo fugiat dolorum velit, numquam iusto asperiores amet expedita laborum facere. Ut sequi doloribus cum enim officia numquam ipsum saepe laborum. Repudiandae exercitationem in ipsa eius aliquam, sapiente excepturi esse veniam vero eligendi fuga error, mollitia hic cumque sit, numquam dolores suscipit aliquid quasi maiores voluptas impedit expedita et nobis! Assumenda, error iste mollitia earum hic doloribus officia dolorum aliquid quibusdam deserunt modi rerum reiciendis in facere nulla incidunt pariatur, ab recusandae voluptas aspernatur? Reiciendis, explicabo dolore nisi corrupti ab minus impedit ipsam, soluta sit veritatis voluptate natus consequuntur tempora ut porro quidem delectus laboriosam officiis culpa cupiditate cumque? Et, dolore vel vitae fuga nobis ratione! Necessitatibus voluptatum ad dignissimos neque consequatur asperiores laborum laudantium exercitationem nesciunt deserunt dolorum eligendi, quod vitae rerum maxime tempore sapiente. Iste veritatis, nostrum distinctio consequuntur dignissimos quis quia perspiciatis cum totam autem illo quos alias a nisi sequi doloribus, officia velit nemo ipsam natus eligendi quidem! Est sequi ipsam doloremque a quod id esse quia sapiente. Dolorum mollitia, quas aliquid adipisci minus pariatur fugiat rem eos amet nostrum in optio ab quod quis, asperiores ea cupiditate quidem eum quasi quia temporibus veniam! Iusto eum quia ex sequi maxime obcaecati minus provident magni aperiam, quae sed illum eos labore iure reprehenderit laboriosam pariatur, voluptatibus ducimus. Iusto, veniam! Animi praesentium quisquam cupiditate voluptas provident dignissimos. Asperiores aperiam molestiae nostrum voluptates. Laboriosam mollitia iste quasi eos quibusdam! Est nesciunt quae eos repudiandae libero, corporis excepturi aperiam consequuntur praesentium labore sed ratione nulla reprehenderit itaque, modi totam eaque debitis, adipisci suscipit dignissimos veniam molestias esse aut. Optio laborum porro modi perspiciatis maxime tempora esse sit iste officia consequuntur id eveniet distinctio enim aperiam voluptas reiciendis placeat quasi dignissimos, tempore expedita harum nulla beatae doloremque? Nostrum dolorum eum voluptas cum voluptatum consequuntur dolore quae, voluptate dolorem perferendis! Modi recusandae ullam incidunt asperiores labore, suscipit quidem a dicta earum et esse dolorem tempora assumenda ex sit quaerat possimus corporis. Voluptatum deleniti hic commodi dolores facilis sunt accusantium nesciunt id voluptatem assumenda dignissimos quisquam ducimus dicta quod ratione officia, omnis modi, ullam voluptates unde ipsam molestiae cupiditate! Repellendus blanditiis placeat ex molestiae exercitationem labore nihil quae corporis minima ratione adipisci hic, iste, magni possimus, veritatis recusandae nobis tempora! Quo magni provident totam, nisi molestias minus quasi, ullam officiis dicta ex ipsa, eligendi aliquid enim sapiente accusantium ad veritatis assumenda. Illum quidem, error commodi sapiente excepturi vero ducimus voluptates? Adipisci harum nobis facere aliquid molestias magni officiis eaque recusandae?",
+            "image": "1756211195865.jpeg",
+            "likedBy": []
+        },
+        {
+            "id": "0c91",
+            "author": "7309",
+            "authorName": "ragib intiser",
+            "postTime": "8/24/2025, 7:56:52 PM",
+            "title": "A day on the mountians",
+            "content": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quia nihil perspiciatis voluptate modi, ipsa error veritatis doloribus, minus expedita cumque eaque! Nobis facilis, autem sapiente ad enim illo quibusdam officia iure veniam itaque atque ullam sequi quas reiciendis deleniti ipsum delectus expedita voluptate reprehenderit. Vel, ut suscipit reiciendis vero obcaecati nihil unde amet quaerat neque nulla ullam, nesciunt ducimus incidunt iusto sed in illo. Iure placeat ab deleniti eveniet dolores similique atque dolor veritatis earum, error aliquam, modi amet sint commodi suscipit inventore, quas esse in? Quia libero quos architecto sit commodi eveniet expedita facere voluptates eius, et repellat fuga magni dolorem minima iure quis facilis quasi odit aperiam rerum molestiae officiis corporis! Impedit laudantium veniam minima eos. Sequi soluta sit nihil, deleniti debitis iusto? Exercitationem iste quibusdam, delectus voluptas incidunt aspernatur qui modi. Doloribus autem aliquid maiores nulla impedit. Laborum, id obcaecati! Esse aspernatur praesentium reprehenderit ipsa dolore laborum exercitationem dolores nihil accusantium culpa optio explicabo aliquid aliquam modi tempora molestias voluptas placeat, nulla odit consequuntur magni necessitatibus, qui pariatur in! Cum nisi officiis maiores veniam fugiat placeat ipsam hic asperiores dignissimos. Fuga magni accusamus eveniet dignissimos dolore provident, magnam ipsam iusto consectetur, blanditiis beatae recusandae nesciunt et. Voluptate et repellat consequatur quam atque debitis consequuntur quidem dignissimos quibusdam ad architecto dolore, consectetur adipisci veniam eius sunt facere enim nulla quod perspiciatis. Laboriosam maiores quia voluptatibus vero eveniet velit dolorum quam quae pariatur non quas accusantium debitis dignissimos, perferendis atque aliquid maxime at iste molestias! Necessitatibus architecto minus optio neque rerum repudiandae, nihil aspernatur laboriosam officiis aut expedita ipsum numquam assumenda facere quis atque, laborum dolor. Obcaecati explicabo nobis voluptas beatae voluptatibus temporibus! Nemo magni alias eos maxime ea ipsa minus nihil totam sit officiis ad quaerat similique, itaque, corrupti incidunt cumque? Cumque enim, quos fuga tenetur doloremque et?Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quia nihil perspiciatis voluptate modi, ipsa error veritatis doloribus, minus expedita cumque eaque! Nobis facilis, autem sapiente ad enim illo quibusdam officia iure veniam itaque atque ullam sequi quas reiciendis deleniti ipsum delectus expedita voluptate reprehenderit. Vel, ut suscipit reiciendis vero obcaecati nihil unde amet quaerat neque nulla ullam, nesciunt ducimus incidunt iusto sed in illo. Iure placeat ab deleniti eveniet dolores similique atque dolor veritatis earum, error aliquam, modi amet sint commodi suscipit inventore, quas esse in? Quia libero quos architecto sit commodi eveniet expedita facere voluptates eius, et repellat fuga magni dolorem minima iure quis facilis quasi odit aperiam rerum molestiae officiis corporis! Impedit laudantium veniam minima eos. Sequi soluta sit nihil, deleniti debitis iusto? Exercitationem iste quibusdam, delectus voluptas incidunt aspernatur qui modi. Doloribus autem aliquid maiores nulla impedit. Laborum, id obcaecati! Esse aspernatur praesentium reprehenderit ipsa dolore laborum exercitationem dolores nihil accusantium culpa optio explicabo aliquid aliquam modi tempora molestias voluptas placeat, nulla odit consequuntur magni necessitatibus, qui pariatur in! Cum nisi officiis maiores veniam fugiat placeat ipsam hic asperiores dignissimos. Fuga magni accusamus eveniet dignissimos dolore provident, magnam ipsam iusto consectetur, blanditiis beatae recusandae nesciunt et. Voluptate et repellat consequatur quam atque debitis consequuntur quidem dignissimos quibusdam ad architecto dolore, consectetur adipisci veniam eius sunt facere enim nulla quod perspiciatis. Laboriosam maiores quia voluptatibus vero eveniet velit dolorum quam quae pariatur non quas accusantium debitis dignissimos, perferendis atque aliquid maxime at iste molestias! Necessitatibus architecto minus optio neque rerum repudiandae, nihil aspernatur laboriosam officiis aut expedita ipsum numquam assumenda facere quis atque, laborum dolor. Obcaecati explicabo nobis voluptas beatae voluptatibus temporibus! Nemo magni alias eos maxime ea ipsa minus nihil totam sit officiis ad quaerat similique, itaque, corrupti incidunt cumque? Cumque enim, quos fuga tenetur doloremque et?",
+            "image": "1756216611721.jpeg",
+            "likedBy": []
+        },
+        {
+            "id": "8bca",
+            "author": "b58b",
+            "authorName": "king joans",
+            "postTime": "8/25/2025, 12:17:56 PM",
+            "title": "Another test heading",
+            "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt quaerat nostrum voluptates ab enim aliquid, quisquam nisi? Ab odio iusto unde atque voluptatum quisquam suscipit, corrupti quae quam aliquid maxime, voluptate mollitia nihil. Quod architecto similique laborum nobis adipisci? Voluptates voluptatibus corporis doloremque labore error ratione debitis magnam ut commodi ex consequatur natus in, ab autem fuga reiciendis saepe cupiditate veniam eaque. In officiis aliquam, voluptatum tenetur repudiandae quas corrupti praesentium excepturi et officia tempore a, minus explicabo debitis rerum ex dolorem! Doloribus libero eaque consequatur explicabo labore. Vero alias architecto minima repellat laboriosam nulla, fugit vel! Dolor, possimus fugit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt quaerat nostrum voluptates ab enim aliquid, quisquam nisi? Ab odio iusto unde atque voluptatum quisquam suscipit, corrupti quae quam aliquid maxime, voluptate mollitia nihil. Quod architecto similique laborum nobis adipisci? Voluptates voluptatibus corporis doloremque labore error ratione debitis magnam ut commodi ex consequatur natus in, ab autem fuga reiciendis saepe cupiditate veniam eaque. In officiis aliquam, voluptatum tenetur repudiandae quas corrupti praesentium excepturi et officia tempore a, minus explicabo debitis rerum ex dolorem! Doloribus libero eaque consequatur explicabo labore. Vero alias architecto minima repellat laboriosam nulla, fugit vel! Dolor, possimus fugit.",
+            "image": false,
+            "likedBy": []
+        }
+    ]
+}
